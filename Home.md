@@ -8,6 +8,7 @@ Waszym zadaniem będzie przeprowadzenie swoich śmiałków przez most wiszący n
 ***
 
 ## Technologie
+* Java
 * JavaFX
 * CSS
 * JUnit
